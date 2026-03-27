@@ -1701,7 +1701,7 @@ void Audio::computeVUlevel() {
   if(vuRight>config.vuThreshold) config.vuThreshold=vuRight;
 }
 
-uint16_t Audio::get_VUlevel(uint16_t dimension){
+uint16_t Audio::getVUlevel(uint16_t dimension){
   if(!VS_PATCH_ENABLE) return 0;
   if(!_vuInitalized || !config.store.vumeter/* || config.vuThreshold==0*/) return 0;
   computeVUlevel();

@@ -335,7 +335,7 @@ public:
     void     forceMono(bool m) {}                        // TODO
     /* VU METER */
     void     setVUmeter();
-    uint16_t get_VUlevel(uint16_t dimension);
+    uint16_t getVUlevel(uint16_t dimension);
     void     computeVUlevel();
     bool     eofHeader;
     // implement several function with respect to the index of string
